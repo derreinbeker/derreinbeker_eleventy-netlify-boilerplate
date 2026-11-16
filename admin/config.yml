@@ -2,10 +2,10 @@ backend:
   name: git-gateway
   branch: master # Branch to update (optional; defaults to master)
 
-# Zum Testen vom cms:
-# local_backend: true
-# npx decap-server
-# npx netlify-cms-proxy-server
+# Lokales Arbeiten: Auf localhost liest und schreibt das CMS die Dateien im
+# Projektordner statt auf GitHub, sofern parallel "npx decap-server" läuft.
+# Online (derreinbeker.de) hat diese Einstellung keine Wirkung.
+local_backend: true
 
 # Neuere decap-cms-Versionen bereinigen die Vorschau standardmäßig (sanitize_preview);
 # das entfernt u. a. <style>-Blöcke in Artikeln. Deshalb beim Feld "body" abgeschaltet.

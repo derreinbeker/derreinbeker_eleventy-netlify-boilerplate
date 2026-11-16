@@ -6,7 +6,8 @@
     "build": "npx @11ty/eleventy",
     "watch": "npx @11ty/eleventy --watch",
     "debug": "DEBUG=* npx @11ty/eleventy",
-    "serve": "ELEVENTY_ENV=development npx @11ty/eleventy --serve"
+    "serve": "ELEVENTY_ENV=development npx @11ty/eleventy --serve",
+    "cms": "npx --yes decap-server & ELEVENTY_ENV=development npx @11ty/eleventy --serve --port=8080"
   },
   "repository": {
     "type": "git",

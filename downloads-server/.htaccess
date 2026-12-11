@@ -1,0 +1,3 @@
+# /ausgaben.json wird von ausgaben.php erzeugt
+RewriteEngine On
+RewriteRule ^ausgaben\.json$ ausgaben.php [L]

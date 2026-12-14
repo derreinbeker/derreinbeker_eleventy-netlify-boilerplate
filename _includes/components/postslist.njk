@@ -1,6 +1,7 @@
 <section class="articlelist">
 	{% for post in postslist %}
 		<article>
+			<p class="articlelist-date"><small><time datetime="{{ post.date | machineDate }}">{{ post.date | readableDate }}</time></small></p>
 			{% if post.data.titleintro %}
 				<a href="{{ post.url | url }}">
 					<h2>{{ post.data.titleintro }}</h2>

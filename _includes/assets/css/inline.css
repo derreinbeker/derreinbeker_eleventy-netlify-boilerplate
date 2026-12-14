@@ -283,6 +283,10 @@ article > *:last-child {
 	line-height: 1.4em;
 }
 
+.articlelist > article > .articlelist-date {
+	opacity: .7;
+}
+
 .articlelist article a:any-link {
 	color: inherit;
 }
